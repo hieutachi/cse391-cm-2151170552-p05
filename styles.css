@@ -20,3 +20,19 @@ button:hover { background: #115e59; }
 .cm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
 .cm-card { border: 1px solid #cbd5e1; padding: 1rem; display: flex; flex-direction: column; }
 .cm-card:hover { box-shadow: 0 4px 12px #0002; }
+.cm-header { flex-direction: column; align-items: flex-start; }
+.cm-nav { flex-direction: column; gap: .75rem; }
+.cm-grid { grid-template-columns: 1fr; }
+.cm-hero { padding: 2rem 1rem; background: #ccfbf1; }
+.cm-btn { display: inline-block; background: var(--cm-primary); color: white; padding: .75rem 1rem; text-decoration: none; }
+.table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.cm-table { min-width: 640px; }
+@media (min-width: 640px) {
+  .cm-header { flex-direction: row; justify-content: space-between; align-items: center; }
+  .cm-nav { flex-direction: row; flex-wrap: wrap; gap: 1.5rem; }
+  .cm-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1024px) {
+  .cm-grid { grid-template-columns: repeat(4, 1fr); }
+  .cm-main { width: 100%; max-width: 1120px; margin: 0 auto; padding: 1rem; }
+}
